@@ -1,8 +1,8 @@
 # Akshay Jadhav — Portfolio
 
-Welcome to the official repository for my personal developer portfolio. This is a sleek, modern, and highly interactive single-page portfolio designed to showcase my projects, hackathon wins, technical skillset, and contact information.
+This is the code for my portfolio. I put my projects, hackathon results, skills and contact details on a single page.
 
-Designed with premium glassmorphism aesthetics, custom micro-interactions, custom cursor tracking, and smooth animations.
+I used frosted glass for the navigation and added a custom cursor that follows your mouse.
 
 ---
 
@@ -17,12 +17,12 @@ Designed with premium glassmorphism aesthetics, custom micro-interactions, custo
 
 ## ⚡ Key Features
 
-- **Frosted Glass Navigation:** Translucent glassmorphism navbar that adapts and becomes more compact on scroll.
-- **Dynamic Section Headings:** Interactive three-line heading style with custom hover-to-glow text transitions.
-- **Custom Cursor:** Custom cursor dot and trailing ring that grows dynamically when hovering over clickable elements.
-- **Interactive Project Showcase:** Responsive grid layouts representing key projects. Hovering over cards highlights the language/tech stack tags with custom orange glows.
-- **Smooth Performance:** Lightweight animations powered by GSAP with high frame rates and hardware acceleration.
-- **Responsive Layout:** Tailored design that automatically adapts to desktop, tablet, and mobile displays.
+- **Navigation:** The translucent bar shrinks as you scroll.
+- **Headings:** The three-line titles glow on hover.
+- **Cursor:** A ring trails the dot and grows over clickable elements.
+- **Projects:** Hover over a card to highlight its tech stack in orange.
+- **Animation:** I used GSAP for the transitions.
+- **Layout:** The grid adjusts to fit phones, tablets and desktops.
 
 ---
 
@@ -41,7 +41,7 @@ The portfolio showcases the following projects (ordered by priority):
 
 ## 🔧 Local Development / How to Run
 
-Since the website is built using vanilla HTML/CSS and lightweight CDN-loaded libraries, you can run it instantly without complex builds:
+The site uses plain HTML and CSS and loads its libraries from a CDN. There’s no build step.
 
 1. **Clone the repository:**
    ```bash
